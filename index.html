@@ -1,44 +1,131 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calculadora Dilucas V1-0926</title>
+<title>Calculadora DI-LUCAS</title>
 
 <style>
-body{
+* {
+    box-sizing: border-box;
+}
+
+body {
     font-family: Arial, sans-serif;
-    background:#f5f5f5;
-    margin:0;
-    padding:20px;
+    background: #eef0e8;
+    margin: 0;
+    padding: 25px;
+    color: white;
 }
 
-.container{
-    max-width:600px;
-    margin:auto;
+.container {
+    max-width: 850px;
+    margin: 35px auto;
+    background: #111514;
+    padding: 35px;
+    border-radius: 28px;
+    box-shadow: 0 15px 40px #0002;
 }
 
-h1{
-    text-align:center;
-    margin-bottom:30px;
+.encabezado {
+    margin-bottom: 35px;
 }
 
-.boton{
-    display:block;
-    width:100%;
-    padding:20px;
-    margin-bottom:15px;
-    text-align:center;
-    text-decoration:none;
-    background:#1F534E;
-    color:white;
-    border-radius:10px;
-    font-size:22px;
-    font-weight:bold;
+.etiqueta {
+    color: #c5ed36;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
-.boton:hover{
-    opacity:0.9;
+h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin: 12px 0;
+    letter-spacing: -1px;
+}
+
+.descripcion {
+    color: #aab4ae;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.opciones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.boton {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 190px;
+    padding: 25px;
+    text-decoration: none;
+    background: #202725;
+    border: 1px solid #39423e;
+    color: white;
+    border-radius: 20px;
+    transition: .2s;
+}
+
+.boton:hover {
+    background: #c5ed36;
+    color: #182000;
+    transform: translateY(-4px);
+}
+
+.icono {
+    font-size: 35px;
+}
+
+.boton h2 {
+    font-size: 21px;
+    margin: 15px 0 7px;
+}
+
+.boton p {
+    font-size: 13px;
+    color: #aab4ae;
+    margin: 0;
+}
+
+.boton:hover p {
+    color: #39451b;
+}
+
+.flecha {
+    font-size: 24px;
+    align-self: flex-end;
+    margin-top: 12px;
+}
+
+.pie {
+    color: #89938d;
+    text-align: center;
+    font-size: 11px;
+    margin-top: 30px;
+}
+
+@media(max-width:600px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 23px;
+        margin: 15px auto;
+    }
+
+    .opciones {
+        grid-template-columns: 1fr;
+    }
+
+    .boton {
+        min-height: 155px;
+    }
 }
 </style>
 </head>
@@ -47,19 +134,51 @@ h1{
 
 <div class="container">
 
-<h1>CALCULADORA DILUCAS V1-0926</h1>
+    <div class="encabezado">
+        <div class="etiqueta">ABERTURAS DI-LUCAS</div>
+        <h1>Calculadora de presupuestos</h1>
+        <p class="descripcion">
+            Seleccioná la línea de aberturas para comenzar
+            a calcular tu presupuesto.
+        </p>
+    </div>
 
-<a class="boton"
-href="https://aberturasdilucas-a11y.github.io/calculadora-dilucas/">
-🪟 LINEA HERRERO
-</a>
+    <div class="opciones">
 
-<a class="boton"
-href="https://aberturasdilucas-a11y.github.io/calculadora-modena/">
-🪟 LINEA MODENA
-</a>
+        <a class="boton"
+        href="https://aberturasdilucas-a11y.github.io/calculadora-dilucas/">
+
+            <span class="icono">🪟</span>
+
+            <div>
+                <h2>LÍNEA HERRERO</h2>
+                <p>Ventanas, rejas y complementos.</p>
+            </div>
+
+            <span class="flecha">↗</span>
+        </a>
+
+        <a class="boton"
+        href="https://aberturasdilucas-a11y.github.io/calculadora-modena/">
+
+            <span class="icono">🏠</span>
+
+            <div>
+                <h2>LÍNEA MODENA</h2>
+                <p>Aberturas de aluminio línea Modena.</p>
+            </div>
+
+            <span class="flecha">↗</span>
+        </a>
+
+    </div>
+
+    <div class="pie">
+        ABERTURAS DI-LUCAS · LAFERRERE · AV. LURO 4010
+    </div>
 
 </div>
 
 </body>
 </html>
+
